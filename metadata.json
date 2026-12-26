@@ -1,0 +1,6 @@
+{
+  "name": "پێشانگای ئاشتی",
+  "description": "پەڕەی فەرمی پێشانگای ئاشتی بۆ سکانکردنی کیوئاڕ کۆد — وێبسایت، واتسئەپ، گروپی واتسئەپ و ناونیشانی دوکان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
